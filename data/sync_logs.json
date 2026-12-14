@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "synced_at": 1796615872699,
+  "total": 205,
+  "added": 1,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ },
+ {
+  "id": 2,
+  "synced_at": 1796692654108,
+  "total": 205,
+  "added": 0,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ },
+ {
+  "id": 3,
+  "synced_at": 1796779055543,
+  "total": 205,
+  "added": 0,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ },
+ {
+  "id": 4,
+  "synced_at": 1796865466604,
+  "total": 205,
+  "added": 0,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ },
+ {
+  "id": 5,
+  "synced_at": 1796951856012,
+  "total": 205,
+  "added": 0,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ },
+ {
+  "id": 6,
+  "synced_at": 1797038256060,
+  "total": 205,
+  "added": 0,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ },
+ {
+  "id": 7,
+  "synced_at": 1797124654993,
+  "total": 205,
+  "added": 0,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ },
+ {
+  "id": 8,
+  "synced_at": 1797211054294,
+  "total": 205,
+  "added": 0,
+  "succeeded": 205,
+  "skipped": 0,
+  "note": ""
+ }
+]

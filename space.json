@@ -1,0 +1,15 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [
+    {
+      "action": "syncLibrary",
+      "id": "ai-video-prompts-daily-sync",
+      "purpose": "每天检查 GitHub 仓库 apimodels/muse-video-prompts 是否有新增提示词，有新增时同步到灵感与提示词库并更新分类计数、作者和原帖链接",
+      "schedule": "daily 09:17 Asia/Shanghai"
+    }
+  ],
+  "name": "AI 视频工作流空间",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "ai-shi-pin-gong-zuo-liu-kong-jian"
+}
